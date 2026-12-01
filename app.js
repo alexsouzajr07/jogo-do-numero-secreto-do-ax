@@ -10,7 +10,7 @@ function exibirTextoNaTela(tag, texto){
 }
 function exibirMenssagemInicial(){
     exibirTextoNaTela('h1', 'Jogo do AX');
-    exibirTextoNaTela('p', 'Escolha um número de 1 a 100.');
+    exibirTextoNaTela('p', 'Escolha um número de 1 a 50.');
 }
 exibirMenssagemInicial()
 
@@ -35,7 +35,7 @@ function verificarChute() {
 }
 
 function gerarNumeroAleatorio() {
-    let numeroEscolhido = parseInt(Math.random() * 100 + 1);
+    let numeroEscolhido = parseInt(Math.random() * 50 + 1);
     let quantidadeElementos = numeroSorteado.length;
     
     if (quantidadeElementos == 4){
