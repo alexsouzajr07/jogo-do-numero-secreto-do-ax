@@ -1,5 +1,7 @@
 # 🎯 Jogo do Número Secreto
 
+Jogo utilizado para o curso de lógica de programação da alura.
+
 Um jogo simples e divertido em que você tenta adivinhar o número secreto escolhido pelo computador!
 
 ## 🎮 Sobre o jogo
