@@ -21,7 +21,7 @@ O computador sorteia um número aleatório e você precisa descobrir qual é. A 
 
 ## 🛠️ Tecnologias utilizadas
 
-- **HTML5**: estrutura da página
+- **HTML**: estrutura da página
 - **CSS**: estilo e visual do jogo
 - **JavaScript**: lógica do jogo (sorteio do número, comparação e dicas)
 
